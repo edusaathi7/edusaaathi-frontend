@@ -1,0 +1,264 @@
+[
+  {
+    "id": "5",
+    "slug": "bca-bachelor-of-computer-applications",
+    "name": "BCA - Bachelor of Computer Applications",
+    "shortDescription": "Comprehensive BCA - Bachelor of Computer Applications program with top placement assistance.",
+    "description": "Comprehensive BCA - Bachelor of Computer Applications program with top placement assistance.",
+    "duration": "3 Years",
+    "eligibility": "10+2 from a recognised board (varies by institution)",
+    "fees": null,
+    "highlights": [
+      "Comprehensive curriculum",
+      "Industry recognized",
+      "Career guidance"
+    ],
+    "admissionInfo": "Consult official admissions prospectus",
+    "image": null,
+    "imageAlt": null,
+    "published": true,
+    "updatedAt": "2026-10-28T05:24:21.915997Z"
+  },
+  {
+    "id": "4",
+    "slug": "bba-bachelor-of-business-administration",
+    "name": "BBA - Bachelor of Business Administration",
+    "shortDescription": "Comprehensive BBA - Bachelor of Business Administration program with top placement assistance.",
+    "description": "Comprehensive BBA - Bachelor of Business Administration program with top placement assistance.",
+    "duration": "3 Years",
+    "eligibility": "10+2 from a recognised board (varies by institution)",
+    "fees": null,
+    "highlights": [
+      "Comprehensive curriculum",
+      "Industry recognized",
+      "Career guidance"
+    ],
+    "admissionInfo": "Consult official admissions prospectus",
+    "image": null,
+    "imageAlt": null,
+    "published": true,
+    "updatedAt": "2026-10-28T05:24:21.849814Z"
+  },
+  {
+    "id": "3",
+    "slug": "mba-master-of-business-administration",
+    "name": "MBA - Master of Business Administration",
+    "shortDescription": "Comprehensive MBA - Master of Business Administration program with top placement assistance.",
+    "description": "Comprehensive MBA - Master of Business Administration program with top placement assistance.",
+    "duration": "2 Years",
+    "eligibility": "10+2 from a recognised board (varies by institution)",
+    "fees": null,
+    "highlights": [
+      "Comprehensive curriculum",
+      "Industry recognized",
+      "Career guidance"
+    ],
+    "admissionInfo": "Consult official admissions prospectus",
+    "image": null,
+    "imageAlt": null,
+    "published": true,
+    "updatedAt": "2026-10-28T05:24:21.784959Z"
+  },
+  {
+    "id": "1",
+    "slug": "btech-computer-science-engineering",
+    "name": "B.Tech - Computer Science & Engineering",
+    "shortDescription": "Comprehensive B.Tech - Computer Science & Engineering program with top placement assistance.",
+    "description": "Comprehensive B.Tech - Computer Science & Engineering program with top placement assistance.",
+    "duration": "4 Years",
+    "eligibility": "10+2 from a recognised board (varies by institution)",
+    "fees": null,
+    "highlights": [
+      "Comprehensive curriculum",
+      "Industry recognized",
+      "Career guidance"
+    ],
+    "admissionInfo": "Consult official admissions prospectus",
+    "image": null,
+    "imageAlt": null,
+    "published": true,
+    "updatedAt": "2026-10-28T05:24:21.635789Z"
+  },
+  {
+    "id": "2",
+    "slug": "btech-artificial-intelligence-data-science",
+    "name": "B.Tech - AI & Data Science",
+    "shortDescription": "Comprehensive B.Tech - Artificial Intelligence & Data Science program with top placement assistance.",
+    "description": "Comprehensive B.Tech - Artificial Intelligence & Data Science program with top placement assistance.",
+    "duration": "4 Years",
+    "eligibility": "10+2 from a recognised board (varies by institution)",
+    "fees": null,
+    "highlights": [
+      "Comprehensive curriculum",
+      "Industry recognized",
+      "Career guidance"
+    ],
+    "admissionInfo": "Consult official admissions prospectus",
+    "image": null,
+    "imageAlt": null,
+    "published": true,
+    "updatedAt": "2026-10-28T05:24:21.709776Z"
+  },
+  {
+    "id": "6",
+    "slug": "mca-master-of-computer-applications",
+    "name": "MCA - Master of Computer Applications",
+    "shortDescription": "Comprehensive MCA - Master of Computer Applications program with top placement assistance.",
+    "description": "Comprehensive MCA - Master of Computer Applications program with top placement assistance.",
+    "duration": "2 Years",
+    "eligibility": "10+2 from a recognised board (varies by institution)",
+    "fees": null,
+    "highlights": [
+      "Comprehensive curriculum",
+      "Industry recognized",
+      "Career guidance"
+    ],
+    "admissionInfo": "Consult official admissions prospectus",
+    "image": null,
+    "imageAlt": null,
+    "published": true,
+    "updatedAt": "2026-10-28T05:24:21.982302Z"
+  },
+  {
+    "id": "12",
+    "slug": "b-com",
+    "name": "B.Com",
+    "shortDescription": "Build a grounding in commerce, accounting and business fundamentals.",
+    "description": "The Bachelor of Commerce is an undergraduate course covering themes across commerce, accounting and business. Subjects and learning pathways vary, making it helpful to compare the structure and requirements of individual programmes.",
+    "duration": "Typically 3 years",
+    "eligibility": "Usually 10+2 from a recognised board. Subject and percentage requirements vary by institution.",
+    "fees": "₹50,000 - ₹1,20,000 / year",
+    "highlights": [
+      "Explore commerce, accounting and business fundamentals",
+      "Compare general and specialised programme options",
+      "Understand the admission requirements for each institution",
+      "High placement assistance in banking & finance"
+    ],
+    "admissionInfo": "Admission typically involves merit-based selection or entrance exam according to university norms.",
+    "image": "/images/course.webp",
+    "imageAlt": "Describe the image",
+    "published": true,
+    "updatedAt": "2026-10-27T10:25:01.642183Z"
+  },
+  {
+    "id": "11",
+    "slug": "bcom",
+    "name": "B.Com",
+    "shortDescription": "Build a grounding in commerce, accounting and business fundamentals.",
+    "description": "The Bachelor of Commerce is an undergraduate course covering themes across commerce, accounting and business. Subjects and learning pathways vary, making it helpful to compare the structure and requirements of individual programmes.",
+    "duration": "Typically 3 years",
+    "eligibility": "Usually 10+2 from a recognised board. Subject and percentage requirements vary by institution.",
+    "fees": "₹50,000 - ₹1,20,000 / year",
+    "highlights": [
+      "Explore commerce, accounting and business fundamentals",
+      "Compare general and specialised programme options",
+      "Understand the admission requirements for each institution",
+      "High placement assistance in banking & finance"
+    ],
+    "admissionInfo": "Admission typically involves merit-based selection or entrance exam according to university norms.",
+    "image": "/images/course.webp",
+    "imageAlt": "Describe the image",
+    "published": true,
+    "updatedAt": "2026-10-27T10:22:24.844594Z"
+  },
+  {
+    "id": "8",
+    "slug": "bsc-nursing-healthcare",
+    "name": "B.Sc - Nursing & Healthcare",
+    "shortDescription": "Comprehensive B.Sc - Nursing & Healthcare program with top placement assistance.",
+    "description": "Comprehensive B.Sc - Nursing & Healthcare program with top placement assistance.",
+    "duration": "4 Years",
+    "eligibility": "10+2 from a recognised board (varies by institution)",
+    "fees": null,
+    "highlights": [
+      "Comprehensive curriculum",
+      "Industry recognized",
+      "Career guidance"
+    ],
+    "admissionInfo": "Consult official admissions prospectus",
+    "image": null,
+    "imageAlt": null,
+    "published": true,
+    "updatedAt": "2026-10-29T06:23:58.331213Z"
+  },
+  {
+    "id": "7",
+    "slug": "mbbs-medicine-surgery",
+    "name": "MBBS - Medicine & Surgery",
+    "shortDescription": "Comprehensive MBBS - Medicine & Surgery program with top placement assistance.",
+    "description": "Comprehensive MBBS - Medicine & Surgery program with top placement assistance.",
+    "duration": "5.5 Years",
+    "eligibility": "10+2 from a recognised board (varies by institution)",
+    "fees": null,
+    "highlights": [
+      "Comprehensive curriculum",
+      "Industry recognized",
+      "Career guidance"
+    ],
+    "admissionInfo": "Consult official admissions prospectus",
+    "image": null,
+    "imageAlt": null,
+    "published": true,
+    "updatedAt": "2026-10-28T05:24:22.050218Z"
+  },
+  {
+    "id": "9",
+    "slug": "digital-marketing-analytics-certification",
+    "name": "Digital Marketing & Analytics",
+    "shortDescription": "Comprehensive Digital Marketing & Analytics Certification program with top placement assistance.",
+    "description": "Comprehensive Digital Marketing & Analytics Certification program with top placement assistance.",
+    "duration": "6 Months",
+    "eligibility": "10+2 from a recognised board (varies by institution)",
+    "fees": null,
+    "highlights": [
+      "Comprehensive curriculum",
+      "Industry recognized",
+      "Career guidance"
+    ],
+    "admissionInfo": "Consult official admissions prospectus",
+    "image": null,
+    "imageAlt": null,
+    "published": true,
+    "updatedAt": "2026-10-28T05:24:22.181373Z"
+  },
+  {
+    "id": "10",
+    "slug": "full-stack-web-software-development",
+    "name": "Full Stack Software Development",
+    "shortDescription": "Comprehensive Full Stack Web & Software Development program with top placement assistance.",
+    "description": "Comprehensive Full Stack Web & Software Development program with top placement assistance.",
+    "duration": "6 Months",
+    "eligibility": "10+2 from a recognised board (varies by institution)",
+    "fees": null,
+    "highlights": [
+      "Comprehensive curriculum",
+      "Industry recognized",
+      "Career guidance"
+    ],
+    "admissionInfo": "Consult official admissions prospectus",
+    "image": null,
+    "imageAlt": null,
+    "published": true,
+    "updatedAt": "2026-10-28T05:24:22.247789Z"
+  },
+  {
+    "id": "15",
+    "slug": "course-example",
+    "name": "Course Example",
+    "shortDescription": "Dess",
+    "description": "Des",
+    "duration": "3 years",
+    "eligibility": "Yes",
+    "fees": null,
+    "highlights": [
+      "Comprehensive curriculum",
+      "Industry recognized",
+      "Career guidance"
+    ],
+    "admissionInfo": "Opened",
+    "image": null,
+    "imageAlt": null,
+    "published": true,
+    "updatedAt": "2026-10-31T06:44:25.315Z"
+  }
+]
